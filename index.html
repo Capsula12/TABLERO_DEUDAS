@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.1/dist/chart.umd.min.js"></script>
 <script src="assets/d3.v7.min.js"></script>
 <script src="assets/provincias.geo.js"></script>
 <!-- Las otras dos escalas del mapa. Van en claro, como los polígonos de
@@ -2069,7 +2069,10 @@ async function fetchJson(url, opts) { return JSON.parse(await fetchText(url, opt
 // ── DUCKDB INIT ───────────────────────────────────────────────────────
 async function initDuckDB() {
   setLoading('Cargando DuckDB-WASM…');
-  const duckdb = await import('https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm/+esm');
+  // Versión fija (la que el CDN servía como "latest" el 2026-11-10): sin número, el
+  // tablero cambiaba de motor solo cada vez que DuckDB publicaba algo. Para actualizar,
+  // cambiar el número acá y probar el tablero entero en local.
+  const duckdb = await import('https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.33.1-dev57.0/+esm');
   const bundle  = await duckdb.selectBundle(duckdb.getJsDelivrBundles());
   const workerUrl = URL.createObjectURL(
     new Blob([`importScripts("${bundle.mainWorker}");`], { type: 'text/javascript' })
