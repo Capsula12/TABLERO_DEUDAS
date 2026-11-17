@@ -1,96 +1,96 @@
 {
   "periodo": "202609",
-  "fecha_generacion": "2026-10-30 00:18:26",
-  "tiempo_generacion_seg": 27.4,
+  "fecha_generacion": "2026-11-17 11:12:07",
+  "tiempo_generacion_seg": 52.6,
   "umbral_mora": "situacion >= 3",
   "vista_total": {
     "tipos": [
       {
         "tipo": "banco",
-        "n_deudores": 14417625,
-        "n_morosos": 2418674,
+        "n_deudores": 14417436,
+        "n_morosos": 2418853,
         "pct_personas_mora": 16.78,
-        "saldo_total_miles": 74289094415.0,
-        "saldo_irreg_miles": 12315505949.0,
+        "saldo_total_miles": 74292508954.0,
+        "saldo_irreg_miles": 12315323805.0,
         "pct_monto_irreg": 16.58
       },
       {
         "tipo": "financiera",
-        "n_deudores": 2231713,
-        "n_morosos": 835327,
-        "pct_personas_mora": 37.43,
-        "saldo_total_miles": 3630309872.0,
-        "saldo_irreg_miles": 658575983.0,
-        "pct_monto_irreg": 18.14
+        "n_deudores": 2231552,
+        "n_morosos": 835430,
+        "pct_personas_mora": 37.44,
+        "saldo_total_miles": 3633699028.0,
+        "saldo_irreg_miles": 660995774.0,
+        "pct_monto_irreg": 18.19
       },
       {
         "tipo": "pnfc",
-        "n_deudores": 13436726,
-        "n_morosos": 4274132,
-        "pct_personas_mora": 31.81,
-        "saldo_total_miles": 15954533051.0,
-        "saldo_irreg_miles": 5470264580.0,
-        "pct_monto_irreg": 34.29
+        "n_deudores": 13449223,
+        "n_morosos": 4282931,
+        "pct_personas_mora": 31.85,
+        "saldo_total_miles": 16008334459.0,
+        "saldo_irreg_miles": 5492787332.0,
+        "pct_monto_irreg": 34.31
       }
     ],
-    "n_personas_universo": 21039533
+    "n_personas_universo": 21046261
   },
   "vista_consumo": {
     "tipos": [
       {
         "tipo": "banco",
-        "n_deudores": 14281681,
-        "n_morosos": 2403869,
+        "n_deudores": 14281491,
+        "n_morosos": 2404058,
         "pct_personas_mora": 16.83,
-        "saldo_total_miles": 53044917918.0,
-        "saldo_irreg_miles": 11692273218.0,
+        "saldo_total_miles": 53048282531.0,
+        "saldo_irreg_miles": 11692185359.0,
         "pct_monto_irreg": 22.04
       },
       {
         "tipo": "financiera",
-        "n_deudores": 2066439,
-        "n_morosos": 831948,
-        "pct_personas_mora": 40.26,
-        "saldo_total_miles": 1977879797.0,
-        "saldo_irreg_miles": 610304449.0,
-        "pct_monto_irreg": 30.86
+        "n_deudores": 2066275,
+        "n_morosos": 832046,
+        "pct_personas_mora": 40.27,
+        "saldo_total_miles": 1981271679.0,
+        "saldo_irreg_miles": 612685848.0,
+        "pct_monto_irreg": 30.92
       },
       {
         "tipo": "pnfc",
-        "n_deudores": 13436726,
-        "n_morosos": 4274132,
-        "pct_personas_mora": 31.81,
-        "saldo_total_miles": 15954533051.0,
-        "saldo_irreg_miles": 5470264580.0,
-        "pct_monto_irreg": 34.29
+        "n_deudores": 13449223,
+        "n_morosos": 4282931,
+        "pct_personas_mora": 31.85,
+        "saldo_total_miles": 16008334459.0,
+        "saldo_irreg_miles": 5492787332.0,
+        "pct_monto_irreg": 34.31
       }
     ],
-    "n_personas_universo": 20938251
+    "n_personas_universo": 20945001
   },
   "cartera_consumo_bcra_calc": {
     "banco": {
-      "saldo_total_miles": 70759119107.0,
-      "saldo_irregular_miles": 8667358897.0,
+      "saldo_total_miles": 70763144118.0,
+      "saldo_irregular_miles": 8667255354.0,
       "ratio_pct": 12.25
     },
     "financiera": {
-      "saldo_total_miles": 3348012580.0,
-      "saldo_irregular_miles": 368663649.0,
-      "ratio_pct": 11.01
+      "saldo_total_miles": 3351477642.0,
+      "saldo_irregular_miles": 371108015.0,
+      "ratio_pct": 11.07
     },
     "pnfc": {
-      "saldo_total_miles": 607614251.0,
-      "saldo_irregular_miles": 607511054.0,
+      "saldo_total_miles": 609776688.0,
+      "saldo_irregular_miles": 609675146.0,
       "ratio_pct": 99.98
     },
     "sistema_regulado": {
-      "saldo_total_miles": 74107131687.0,
-      "saldo_irregular_miles": 9036022546.0,
-      "ratio_pct": 12.19
+      "saldo_total_miles": 74114621760.0,
+      "saldo_irregular_miles": 9038363369.0,
+      "ratio_pct": 12.2
     },
     "total": {
-      "saldo_total_miles": 74714745938.0,
-      "saldo_irregular_miles": 9643533600.0,
+      "saldo_total_miles": 74724398448.0,
+      "saldo_irregular_miles": 9648038515.0,
       "ratio_pct": 12.91
     },
     "definicion": "Cartera 'Para Consumo o Vivienda' según T-CLADEU del BCRA, identificada por el código de actividad '000' que cada entidad informante declara línea por línea en la Central de Deudores. Ratio = SUM(prestamos WHERE situacion BETWEEN 3 AND 6) ÷ SUM(prestamos). Se EXCLUYE `otros_conceptos` (write-offs en Partidas fuera de Balance, cartera adquirida y financiaciones del exterior — Com. A 6966, Sec. 3 del Apartado B) porque el BCRA tampoco lo computa en el ratio del Informe sobre Bancos. Sin filtro adicional de PF ni de gar_pref_b: replica el universo BCRA al pie de la letra."
@@ -107,7 +107,7 @@
     "periodo_resto": "202608",
     "fuente": "BCRA - Informe sobre Bancos, anexo estadístico (2026-08)",
     "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/informe-bancos-anexo.xlsx",
-    "fecha_descarga": "2026-10-30"
+    "fecha_descarga": "2026-11-17"
   },
   "metodologia": {
     "objetivo": "El BCRA mide la mora sobre el dinero prestado: cuánta plata está en problemas. Acá la medimos sobre las personas: cuántos de los deudores están en mora. Son dos preguntas distintas, y la segunda da siempre más alto, porque quien debe $10.000 pesa lo mismo que quien debe $10 millones.",

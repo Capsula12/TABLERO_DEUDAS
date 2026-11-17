@@ -1,8 +1,8 @@
 {
   "periodo": "202609",
   "fecha_ref": "2026-09-30",
-  "fecha_generacion": "2026-10-30 00:05:13",
-  "tiempo_generacion_seg": 182.7,
+  "fecha_generacion": "2026-11-17 10:39:20",
+  "tiempo_generacion_seg": 363.8,
   "filtros": {
     "provincias": [
       {
@@ -315,15 +315,15 @@
     "5": 15
   },
   "totales": {
-    "n_deudores": 20938251,
-    "n_morosos": 5859059,
-    "deuda_total_mm": 70977330.77,
-    "deuda_mora_mm": 17772842.25,
-    "deuda_banco_mm": 53044917.92,
-    "deuda_financiera_mm": 1977879.8,
-    "deuda_pnfc_mm": 15954533.05,
-    "pct_mora_deudores": 27.98,
-    "pct_mora_deuda": 25.04
+    "n_deudores": 20945001,
+    "n_morosos": 5865160,
+    "deuda_total_mm": 71037888.67,
+    "deuda_mora_mm": 17797658.54,
+    "deuda_banco_mm": 53048282.53,
+    "deuda_financiera_mm": 1981271.68,
+    "deuda_pnfc_mm": 16008334.46,
+    "pct_mora_deudores": 28.0,
+    "pct_mora_deuda": 25.05
   },
   "notas_metodologicas": {
     "universo": "Personas humanas (CUIT prefijo 2) vivas (excluye fecha_fallecimiento != '') con consumo > 0. Se excluyen en origen TODAS las líneas con gar_pref_b > 0 (hipotecas, prendas, derechos reales) y las de cartera comercial BCRA (deudores.cartera = 'COMERCIAL' = actividad declarada 001-999; solo entran CONSUMO_VIV y PNFC): el tablero analiza deuda de consumo pura.",
