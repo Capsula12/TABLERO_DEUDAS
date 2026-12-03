@@ -1,8 +1,8 @@
 {
-  "periodo_actual": "202609",
-  "fecha_ref": "2026-09-30",
-  "fecha_generacion": "2026-11-17 11:11:09",
-  "log": "tablero_historico_202609_20261117_103947.log",
+  "periodo_actual": "202610",
+  "fecha_ref": "2026-10-31",
+  "fecha_generacion": "2026-12-03 06:23:48",
+  "log": "tablero_historico_202610_20261203_060015.log",
   "periodos": [
     "202402",
     "202403",
@@ -35,14 +35,15 @@
     "202606",
     "202607",
     "202608",
-    "202609"
+    "202609",
+    "202610"
   ],
   "heuristica_hipotecarios": {
     "umbral_gar_pref_b_miles": 30000,
     "banda_pct": 0.2,
     "nota": "Se marca como hipotecario cada mes de la historia en que, para un (cuil, entidad) que al período actual tiene gar_pref_b > 30,000 miles de $, el monto mensual informado cae dentro de ±20% del gar_pref_b actual. El monto de esos meses se atribuye 100% a la componente hipotecaria (simplificación: no se prorratea). No es un dato oficial del BCRA.",
-    "n_pares_hipotecarios": 145371,
-    "n_cuils_con_hipotecario": 143468,
+    "n_pares_hipotecarios": 149152,
+    "n_cuils_con_hipotecario": 147169,
     "aplica_a_meses": [
       "202402",
       "202403",
@@ -77,7 +78,8 @@
       "202606",
       "202607",
       "202608",
-      "202609"
+      "202609",
+      "202610"
     ],
     "nota_tramos": "En los meses con base propia la componente hipotecaria es EXACTA (líneas con gar_pref_b > 0 en `deudores` de ese mes); la heurística de banda ±20% sólo se usa en los meses reconstruidos desde el 24DSF."
   },
@@ -85,8 +87,8 @@
     "fuente": "INDEC — IPC Nacional Nivel General",
     "archivo": "ipc.csv",
     "periodo_base_ipc": "201612 = 100",
-    "periodo_ref": "202609",
-    "ipc_ref": 12514.1508,
+    "periodo_ref": "202610",
+    "ipc_ref": 12785.9321,
     "nota": "Para ajustar a pesos constantes del período_ref: monto_constante = monto_nominal * (ipc_ref / ipc[periodo])"
   },
   "filtros": {
@@ -390,140 +392,240 @@
     ]
   },
   "totales_periodo_actual": {
-    "n_deudores": 21046261,
-    "n_morosos": 5877622,
-    "deuda_total_mm": 93934542.44,
-    "deuda_ex_hip_mm": 71037888.67,
-    "deuda_hip_mm": 22896653.77
+    "n_deudores": 21077304,
+    "n_morosos": 5731654,
+    "deuda_total_mm": 95852895.4,
+    "deuda_ex_hip_mm": 72181313.38,
+    "deuda_hip_mm": 23671582.03
   },
   "ultimo_mes_completado": {
     "aplicado": true,
-    "n_entidades_rezagadas": 50,
+    "n_entidades_rezagadas": 89,
     "nota": "El mes actual del 24DSF viene incompleto: las entidades listadas no informaron el mes -0 pero sí el mes -1, así que sus valores del mes -1 se arrastraron al mes actual (carry-forward a nivel entidad) para no subregistrar el último punto de la serie. En la próxima actualización este período se recalcula con los datos definitivos (la ventana de 24m lo pisa). Ver docstring de pipeline/4_tablero_historico.py.",
     "entidades": [
       {
-        "cod": "10303",
-        "nombre": "F.F PRIVADO YATASTO"
+        "cod": "00331",
+        "nombre": "BANCO CETELEM ARGENTINA S.A."
       },
       {
-        "cod": "10608",
-        "nombre": "F.F. Y DE ADM FIDEICOMISO DEUDORES AGROP BNA ENTRE RIOS"
+        "cod": "10494",
+        "nombre": "F.F. Y DE ADM. CHACO-ACTIVOS FINANCIEROS"
       },
       {
-        "cod": "10628",
-        "nombre": "F.F. PRIVADO ASSET RECOVERY 5"
+        "cod": "10500",
+        "nombre": "F.F. Y DE ADM. LA RIOJA REFINANCIAMIENTO DEL SECTOR PROD."
+      },
+      {
+        "cod": "10812",
+        "nombre": "F.F. Y DE ADM REFINANCIAMIENTO DEUDORES AGROP PCIA DE RIO NEGRO"
       },
       {
         "cod": "10914",
         "nombre": "RECUPERO DE ACTIVOS FIDEICOMISO FINANCIERO"
       },
       {
-        "cod": "10915",
-        "nombre": "F.F. CENTURIA"
+        "cod": "10922",
+        "nombre": "Maipú Fideicomiso Financiero"
       },
       {
-        "cod": "10921",
-        "nombre": "Flex Fideicomiso Financiero"
+        "cod": "44077",
+        "nombre": "COMPAÑIA FINANCIERA ARGENTINA S.A."
       },
       {
-        "cod": "10923",
-        "nombre": "F.F. PRIVADO GREEN LIGHT"
+        "cod": "45056",
+        "nombre": "MONTEMAR COMPAÑIA FINANCIERA S.A."
       },
       {
-        "cod": "10925",
-        "nombre": "F.F. Privado HRC Recupero"
+        "cod": "50001",
+        "nombre": "ACINDAR PYMES SGR"
+      },
+      {
+        "cod": "50005",
+        "nombre": "AVAL FEDERAL SGR"
+      },
+      {
+        "cod": "50029",
+        "nombre": "Fid Aval SGR"
+      },
+      {
+        "cod": "50034",
+        "nombre": "Rig Avales S.G.R"
+      },
+      {
+        "cod": "50036",
+        "nombre": "Móvil S.G.R."
+      },
+      {
+        "cod": "50038",
+        "nombre": "INNOVA SGR"
+      },
+      {
+        "cod": "50043",
+        "nombre": "Neuquèn Pymes SGR"
+      },
+      {
+        "cod": "51008",
+        "nombre": "Fondo de Garantías Entre Ríos S.A.P.E.M. (FO.GA.ER. S.A.P.E.M.)"
+      },
+      {
+        "cod": "51014",
+        "nombre": "Fondo de Garantía Catamarca Sociedad Anónima con Participación Estatal"
+      },
+      {
+        "cod": "55001",
+        "nombre": "Accicom S.A."
       },
       {
         "cod": "55002",
         "nombre": "AMEPORT Mutual del Personal del Estado Nacional Provincial Municipal y"
       },
       {
-        "cod": "55009",
-        "nombre": "Carsa S.A."
+        "cod": "55005",
+        "nombre": "Asociación Mutual de las Fuerzas Armadas y Seguridad (AMFAYS)"
+      },
+      {
+        "cod": "55025",
+        "nombre": "Cuotitas S.A."
       },
       {
         "cod": "55041",
         "nombre": "Naldo Lombardi S.A."
       },
       {
-        "cod": "55042",
-        "nombre": "Plural Cooperativa de Crédito, Consumo y Vivienda Ltda."
-      },
-      {
         "cod": "55048",
         "nombre": "Sicom S.A."
       },
       {
-        "cod": "55063",
-        "nombre": "Uninverc S.A."
+        "cod": "55075",
+        "nombre": "IDUN INVERSIONES S.A."
+      },
+      {
+        "cod": "55086",
+        "nombre": "Asociación Mutual Asis"
+      },
+      {
+        "cod": "55088",
+        "nombre": "Asociación Mutual de Docentes de la Provincia del Chaco"
+      },
+      {
+        "cod": "55090",
+        "nombre": "DILCAR S.A."
+      },
+      {
+        "cod": "55125",
+        "nombre": "Cooperativa de Vivienda, Crédito, Consumo y Servicios Sociales Candela"
+      },
+      {
+        "cod": "55133",
+        "nombre": "Rotas S.A."
+      },
+      {
+        "cod": "55146",
+        "nombre": "LIPACO MERCANTIL S.A."
       },
       {
         "cod": "55159",
         "nombre": "TCC Cooperativa de Crédito, Consumo y Vivienda Limitada"
       },
       {
-        "cod": "55219",
-        "nombre": "Cooperativa de Vivienda Crédito y Consumo La Integradora Limitada"
+        "cod": "55160",
+        "nombre": "Arrayanes Cooperativa de Vivienda, Crédito y Consumo"
       },
       {
-        "cod": "55234",
-        "nombre": "1° de Julio Cooperativa de Vivienda, Crédito y Consumo Ltda"
+        "cod": "55163",
+        "nombre": "FF Capital Group S.A."
       },
       {
-        "cod": "55265",
-        "nombre": "CRE-DIN S. A."
+        "cod": "55186",
+        "nombre": "Confinance S.A."
       },
       {
-        "cod": "55266",
-        "nombre": "CRÉDITO DEL VALLE S.A."
+        "cod": "55200",
+        "nombre": "Cooperativa de Vivienda, Crédito y Consumo para el Desarrollo Ltda (CO"
       },
       {
-        "cod": "55267",
-        "nombre": "ACUATRO S.A."
+        "cod": "55210",
+        "nombre": "Del País Cooperativa de Crédito, Consumo y Vivienda Ltda."
+      },
+      {
+        "cod": "55213",
+        "nombre": "Multiplycard S.A."
+      },
+      {
+        "cod": "55227",
+        "nombre": "Mutual Federada 25 de junio SPR"
+      },
+      {
+        "cod": "55255",
+        "nombre": "DINEFA S.R.L."
+      },
+      {
+        "cod": "55256",
+        "nombre": "MSA CREDITOS S.A."
+      },
+      {
+        "cod": "55258",
+        "nombre": "HOMYT S.A"
+      },
+      {
+        "cod": "55263",
+        "nombre": "FINANCOMPRA S.A."
       },
       {
         "cod": "55277",
         "nombre": "ASOCIACION MUTUAL FIAT CONCORD"
       },
       {
+        "cod": "55279",
+        "nombre": "SOLVENTA SAS"
+      },
+      {
         "cod": "55281",
         "nombre": "ASOCIACION MUTUAL CELESOL DE SERVICIOS INTEGRALES Y EDUCATIVOS"
+      },
+      {
+        "cod": "55288",
+        "nombre": "GLOBAL CAPITAL MANAGEMENT SA"
       },
       {
         "cod": "55295",
         "nombre": "CREDITAM LIMITADA S.A."
       },
       {
-        "cod": "55310",
-        "nombre": "MACRO SOLUTIONS SA"
+        "cod": "55297",
+        "nombre": "FINANCITY S.A."
       },
       {
-        "cod": "55312",
-        "nombre": "ABAN DIGITAL S.A."
+        "cod": "55309",
+        "nombre": "MUTUAL DEL PERSONAL DEL MINISTERIO DE EDUCACION Y JUSTICIA DE LA NACIO"
       },
       {
-        "cod": "55320",
-        "nombre": "POTSDAM S.A."
+        "cod": "55314",
+        "nombre": "REGGIO DI CALABRIA S.R.L."
+      },
+      {
+        "cod": "55332",
+        "nombre": "FENIXCRED S.A."
       },
       {
         "cod": "55338",
         "nombre": "TRESSFEN SA"
       },
       {
-        "cod": "55352",
-        "nombre": "Cooperativa de vivienda crédito y consumo San José Ltda"
-      },
-      {
         "cod": "55355",
         "nombre": "FULLCREDIT SA"
       },
       {
-        "cod": "55366",
-        "nombre": "CYAP NOW S.A."
+        "cod": "55357",
+        "nombre": "CREDIBEL S.A."
       },
       {
-        "cod": "55367",
-        "nombre": "INVERSORA DEL NORTE S.A."
+        "cod": "55360",
+        "nombre": "Credi-Full S.A."
+      },
+      {
+        "cod": "55382",
+        "nombre": "UFINAN SA"
       },
       {
         "cod": "55389",
@@ -534,72 +636,128 @@
         "nombre": "BELMONT CAPITAL S.A."
       },
       {
-        "cod": "55411",
-        "nombre": "CREDITAN COOPERATIVA DE VIVIENDA CREDITO Y CONSUMO LTDA"
+        "cod": "55403",
+        "nombre": "FACILCRED S.A."
       },
       {
-        "cod": "55439",
-        "nombre": "MUTUAL DE PORTEÑA ASOCIACION CULTURAL Y DEPORTIVA"
+        "cod": "55450",
+        "nombre": "PRESTY SRL"
       },
       {
-        "cod": "55449",
-        "nombre": "FIDEICOMISO PRIVADO DE ADMINISTRACION CENFIDE"
-      },
-      {
-        "cod": "55456",
-        "nombre": "PREST SPC SAS"
+        "cod": "55454",
+        "nombre": "BIA SRL"
       },
       {
         "cod": "55458",
         "nombre": "SOLVERS S.A."
       },
       {
-        "cod": "55481",
-        "nombre": "AGMA S.R.L"
+        "cod": "55479",
+        "nombre": "FIDUCIA ARGENTINA S.A.S."
       },
       {
-        "cod": "55486",
-        "nombre": "TODOPAY S.R.L."
+        "cod": "55480",
+        "nombre": "RUMKALO S.R.L."
+      },
+      {
+        "cod": "55493",
+        "nombre": "OPENCRED SA"
       },
       {
         "cod": "55497",
         "nombre": "FINLATINA SA"
       },
       {
-        "cod": "55521",
-        "nombre": "GRAY MATTER SRL"
+        "cod": "55498",
+        "nombre": "LANTI SA"
       },
       {
-        "cod": "55532",
-        "nombre": "PLUS COOPERATIVA DE CREDITO CONS Y VIV LTDA."
+        "cod": "55501",
+        "nombre": "DIE ZUKUNFT SA"
       },
       {
-        "cod": "55580",
-        "nombre": "Platinum Viajes S.A."
+        "cod": "55514",
+        "nombre": "CARTASUR CARDS S.A.U"
       },
       {
-        "cod": "70142",
-        "nombre": "ALARFIN S.A."
+        "cod": "55515",
+        "nombre": "Fidelity SRL"
       },
       {
-        "cod": "70252",
-        "nombre": "JUCARD JUNIN S.R.L."
+        "cod": "55597",
+        "nombre": "Credito Azteca S.R.L."
+      },
+      {
+        "cod": "70168",
+        "nombre": "DIGIFIN S. A."
+      },
+      {
+        "cod": "70212",
+        "nombre": "CREDI-PAZ S.A."
+      },
+      {
+        "cod": "70268",
+        "nombre": "Asociación Mutual 20 de Julio"
+      },
+      {
+        "cod": "70270",
+        "nombre": "Asociación Mutual Club Social Deportivo Ascensión"
+      },
+      {
+        "cod": "70420",
+        "nombre": "Corfa Servi S.R.L."
+      },
+      {
+        "cod": "70433",
+        "nombre": "SISCOM S.R.L."
+      },
+      {
+        "cod": "70435",
+        "nombre": "SERVICIOS FECESCOR S.A"
       },
       {
         "cod": "70903",
         "nombre": "Única compañía de Crédito S.A."
       },
       {
-        "cod": "72106",
-        "nombre": "ASOCIACION MUTUAL VENADO TUERTO"
+        "cod": "71101",
+        "nombre": "NOA CARD S.A."
+      },
+      {
+        "cod": "71103",
+        "nombre": "GLOBAL S.R.L."
+      },
+      {
+        "cod": "71202",
+        "nombre": "EMPRESUR S.A."
+      },
+      {
+        "cod": "71302",
+        "nombre": "CUMAR SA"
+      },
+      {
+        "cod": "71801",
+        "nombre": "DATA 2000 S.A."
+      },
+      {
+        "cod": "72112",
+        "nombre": "ASOC MUTUAL SOC CTRO EC CAÑADA DE GOMEZ"
+      },
+      {
+        "cod": "72306",
+        "nombre": "VALLE FERTIL S.A."
       },
       {
         "cod": "72613",
         "nombre": "NORYSUR SOCIEDAD ANONIMA"
       },
       {
-        "cod": "72641",
-        "nombre": "SUPRESTAMO SAS"
+        "cod": "72614",
+        "nombre": "MUTUAL DE DOCENTES DE NEUQUEN"
+      },
+      {
+        "cod": "72639",
+        "nombre": "SILOHUB ARGENTINA S.A.S."
       }
     ]
   },
@@ -611,8 +769,8 @@
   "consolidado": {
     "nota": "Serie consolidada multi-generación: cada corrida mensual de pipeline/4_tablero_historico.py pisa los meses de su ventana de 24 meses y preserva los anteriores tal como los dejó la generación que los aportó (heurística hipotecaria y padrón de ese momento). `fuentes` indica qué generación aportó cada mes.",
     "ventana_meses_por_generacion": 24,
-    "generacion_mas_reciente": "202609",
-    "fecha_consolidacion": "2026-11-17 11:11:12",
+    "generacion_mas_reciente": "202610",
+    "fecha_consolidacion": "2026-12-03 06:23:51",
     "fuentes": {
       "202407": "202601",
       "202408": "202601",
@@ -632,20 +790,21 @@
       "202510": "202601",
       "202511": "202601",
       "202512": "202601",
-      "202601": "202609",
-      "202602": "202609",
-      "202603": "202609",
-      "202604": "202609",
-      "202605": "202609",
-      "202606": "202609",
+      "202601": "202610",
+      "202602": "202610",
+      "202603": "202610",
+      "202604": "202610",
+      "202605": "202610",
+      "202606": "202610",
       "202402": "202601",
       "202403": "202601",
       "202404": "202601",
       "202405": "202601",
       "202406": "202601",
-      "202607": "202609",
-      "202608": "202609",
-      "202609": "202609"
+      "202607": "202610",
+      "202608": "202610",
+      "202609": "202610",
+      "202610": "202610"
     }
   },
   "corte_universo": {
@@ -654,11 +813,11 @@
     "nota": "Entre junio y julio de 2024 el BCRA subió de $1.000 a $25.000 el importe mínimo que las entidades deben informar a la Central de Deudores. Se cayeron 5,4 millones de registros (35,3 M a 29,9 M) y 3,1 millones de personas humanas, casi todas con deudas chicas: la mediana de los que dejaron de aparecer era de $12.000. No cambió quién informa: 432 entidades en junio, 454 en julio. Los niveles de los dos tramos NO son comparables entre sí; dentro de cada tramo sí lo son. El piso quedó fijo en términos nominales, así que la inflación lo licúa: explica ~4% del crecimiento de registros acumulado hasta 2026-01."
   },
   "totales_periodo_actual_previo_24dsf": {
-    "n_deudores": 21046336,
-    "n_morosos": 5875357,
-    "deuda_total_mm": 93952930.44,
-    "deuda_ex_hip_mm": 80230439.74,
-    "deuda_hip_mm": 13722490.7
+    "n_deudores": 21077375,
+    "n_morosos": 5729535,
+    "deuda_total_mm": 95872376.31,
+    "deuda_ex_hip_mm": 81633311.68,
+    "deuda_hip_mm": 14239064.63
   },
   "metodologia_por_mes": {
     "exactos": [
@@ -670,7 +829,8 @@
       "202606",
       "202607",
       "202608",
-      "202609"
+      "202609",
+      "202610"
     ],
     "reconstruidos": [
       "202402",
@@ -698,6 +858,6 @@
       "202512"
     ],
     "nota": "Los meses 'exactos' se calculan desde la tabla `deudores` de la base propia de ese mes (canon idéntico a la pestaña General, componente hipotecaria exacta por gar_pref_b, sin sesgo de supervivencia ni carry-forward). Los 'reconstruidos' salen del 24DSF (historico_24m) vía pipeline/4_tablero_historico.py: usan la heurística de hipotecarios y están filtrados contra los vínculos vigentes en el mes de su generación, por lo que SUBREGISTRAN a quienes ya cancelaron (hasta ~19% en el mes más viejo de la ventana). No comparar niveles entre ambos tramos sin tenerlo en cuenta.",
-    "generado": "2026-11-17 11:36:44"
+    "generado": "2026-12-03 06:54:08"
   }
 }

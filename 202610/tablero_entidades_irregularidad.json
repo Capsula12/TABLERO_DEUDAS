@@ -1,0 +1,125 @@
+{
+  "periodo": "202610",
+  "fecha_generacion": "2026-12-03 06:24:44",
+  "tiempo_generacion_seg": 52.0,
+  "umbral_mora": "situacion >= 3",
+  "vista_total": {
+    "tipos": [
+      {
+        "tipo": "banco",
+        "n_deudores": 14460418,
+        "n_morosos": 2442359,
+        "pct_personas_mora": 16.89,
+        "saldo_total_miles": 75731644150.0,
+        "saldo_irreg_miles": 12588881364.0,
+        "pct_monto_irreg": 16.62
+      },
+      {
+        "tipo": "financiera",
+        "n_deudores": 2256719,
+        "n_morosos": 849452,
+        "pct_personas_mora": 37.64,
+        "saldo_total_miles": 3739370807.0,
+        "saldo_irreg_miles": 684231792.0,
+        "pct_monto_irreg": 18.3
+      },
+      {
+        "tipo": "pnfc",
+        "n_deudores": 13501064,
+        "n_morosos": 4086915,
+        "pct_personas_mora": 30.27,
+        "saldo_total_miles": 16381880446.0,
+        "saldo_irreg_miles": 5609304352.0,
+        "pct_monto_irreg": 34.24
+      }
+    ],
+    "n_personas_universo": 21077304
+  },
+  "vista_consumo": {
+    "tipos": [
+      {
+        "tipo": "banco",
+        "n_deudores": 14324435,
+        "n_morosos": 2427757,
+        "pct_personas_mora": 16.95,
+        "saldo_total_miles": 53802265766.0,
+        "saldo_irreg_miles": 11947422592.0,
+        "pct_monto_irreg": 22.21
+      },
+      {
+        "tipo": "financiera",
+        "n_deudores": 2087539,
+        "n_morosos": 845935,
+        "pct_personas_mora": 40.52,
+        "saldo_total_miles": 1997167164.0,
+        "saldo_irreg_miles": 633311630.0,
+        "pct_monto_irreg": 31.71
+      },
+      {
+        "tipo": "pnfc",
+        "n_deudores": 13501064,
+        "n_morosos": 4086915,
+        "pct_personas_mora": 30.27,
+        "saldo_total_miles": 16381880446.0,
+        "saldo_irreg_miles": 5609304352.0,
+        "pct_monto_irreg": 34.24
+      }
+    ],
+    "n_personas_universo": 20976377
+  },
+  "cartera_consumo_bcra_calc": {
+    "banco": {
+      "saldo_total_miles": 71670045322.0,
+      "saldo_irregular_miles": 8420890984.0,
+      "ratio_pct": 11.75
+    },
+    "financiera": {
+      "saldo_total_miles": 3427753234.0,
+      "saldo_irregular_miles": 364889173.0,
+      "ratio_pct": 10.65
+    },
+    "pnfc": {
+      "saldo_total_miles": 787301720.0,
+      "saldo_irregular_miles": 787204294.0,
+      "ratio_pct": 99.99
+    },
+    "sistema_regulado": {
+      "saldo_total_miles": 75097798556.0,
+      "saldo_irregular_miles": 8785780157.0,
+      "ratio_pct": 11.7
+    },
+    "total": {
+      "saldo_total_miles": 75885100276.0,
+      "saldo_irregular_miles": 9572984451.0,
+      "ratio_pct": 12.62
+    },
+    "definicion": "Cartera 'Para Consumo o Vivienda' según T-CLADEU del BCRA, identificada por el código de actividad '000' que cada entidad informante declara línea por línea en la Central de Deudores. Ratio = SUM(prestamos WHERE situacion BETWEEN 3 AND 6) ÷ SUM(prestamos). Se EXCLUYE `otros_conceptos` (write-offs en Partidas fuera de Balance, cartera adquirida y financiaciones del exterior — Com. A 6966, Sec. 3 del Apartado B) porque el BCRA tampoco lo computa en el ratio del Informe sobre Bancos. Sin filtro adicional de PF ni de gar_pref_b: replica el universo BCRA al pie de la letra."
+  },
+  "bcra_referencia": {
+    "bcra_total_sp_pct": 7.5,
+    "bcra_familias_pct": 12.2,
+    "bcra_empresas_pct": 3.8,
+    "bcra_personales_pct": 16.6,
+    "bcra_tarjetas_pct": 11.2,
+    "bcra_hipotecarios_pct": 1.6,
+    "bcra_prendarios_pct": 7.8,
+    "periodo_familias": "202609",
+    "periodo_resto": "202609",
+    "fuente": "BCRA - Informe sobre Bancos, anexo estadístico (2026-09)",
+    "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/informe-bancos-anexo.xlsx",
+    "fecha_descarga": "2026-12-03"
+  },
+  "metodologia": {
+    "objetivo": "El BCRA mide la mora sobre el dinero prestado: cuánta plata está en problemas. Acá la medimos sobre las personas: cuántos de los deudores están en mora. Son dos preguntas distintas, y la segunda da siempre más alto, porque quien debe $10.000 pesa lo mismo que quien debe $10 millones.",
+    "por_que_difieren": "Además, el ratio del BCRA se calcula sobre los préstamos que siguen en el balance de la entidad. Cuando un banco da un crédito por perdido lo saca de ahí, y desde ese momento deja de contar, aunque la persona siga debiéndolo, siga informada a la Central de Deudores y siga recibiendo reclamos de cobro.",
+    "como_se_cuenta": "Alguien es deudor de un tipo de acreedor si tiene al menos un crédito con una entidad de ese tipo, y está en mora con ese tipo si su peor situación ahí es 3 o superior. Si debe sólo a una PNFC, no cuenta como moroso de los bancos.",
+    "las_dos_vistas": "Las dos vistas se diferencian sólo en las garantías reales. \"Toda la deuda\" suma las hipotecas y las prendas, y es el mismo universo que la pestaña Histórico. \"Sólo consumo\" usa el recorte de la pestaña General: sin garantías reales y descontando el plazo fijo dado en garantía. Ninguna de las dos incluye la cartera comercial, que en todo el tablero queda afuera.",
+    "linea_de_referencia": "La línea punteada replica la fórmula del BCRA sobre nuestra propia base, para comparar contra un número calculado con los mismos datos y no contra un informe con dos meses de desfase. Da dentro de 0,1 puntos del valor publicado.",
+    "fuente_bcra": "Informe sobre Bancos del BCRA (https://www.bcra.gob.ar/PublicacionesEstadisticas/Informes_Anuales.asp) y Cuadro de Situación de Deudores (https://www.bcra.gob.ar/entidades-financieras-situacion-deudores/)."
+  },
+  "fuentes": {
+    "local": "Central de Deudores BCRA — tabla `deudores` de la base consolidada mensual consolidadoAAAAMM.duckdb (ver leeme.md §3)",
+    "bcra": "BCRA — Informe sobre Bancos / Situación de Deudores (https://www.bcra.gob.ar/entidades-financieras-situacion-deudores/)",
+    "padron": "ARCA Padrón Único de Contribuyentes (filtro de fallecidos)"
+  }
+}
